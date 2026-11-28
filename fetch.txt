@@ -1,3 +1,1 @@
-vote.jpg https://images.unsplash.com/photo-1782998307726-f93ec14eda24?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
-cash.jpg https://images.unsplash.com/photo-1680251709576-8ba2519bb06d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
-ship.jpg https://images.unsplash.com/photo-1670121180583-39ab653a071c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+dzflag.jpg https://images.unsplash.com/photo-1676970125085-94859ded2605?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
