@@ -1,1 +1,4 @@
-hand.jpg https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+redcard.jpg https://images.unsplash.com/photo-1556172437-ce5a8a6b11bc?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+flagref.jpg https://images.unsplash.com/photo-1681220313774-6aeaac120ec4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+maflag.jpg https://images.unsplash.com/photo-1776151976038-b7e9e0e81c3e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+goldball.jpg https://images.unsplash.com/photo-1704313097739-082bc2e8c945?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
